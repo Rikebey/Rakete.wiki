@@ -6,12 +6,10 @@ Das Universum ist ein nahezu luftleerer Raum, wie man weiß. Das erste newton‘
 
 ## Formel
 
-
-
 Rückstoßprinzip: 
 
 F<sub>TS->R</sub> = - F<sub>R -> TS
 
-
+m * a = - m * a
 
 
