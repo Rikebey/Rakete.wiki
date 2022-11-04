@@ -13,6 +13,5 @@ Rückstoßprinzip:
 F<sub>TS->R</sub> = - F<sub>R -> TS
 
 
-![image](https://user-images.githubusercontent.com/112691719/200039406-a30c6e94-b50a-469a-a55b-52ac7b38bd00.jpeg)
 
 
