@@ -9,3 +9,7 @@ Das Universum ist ein nahezu luftleerer Raum, wie man weiß. Das erste newton‘
 Rückstoßprinzip: 
 
 F (von) TS -> R = - F (von) R -> TS
+
+![image](https://user-images.githubusercontent.com/112691719/200039406-a30c6e94-b50a-469a-a55b-52ac7b38bd00.jpeg)
+
+
