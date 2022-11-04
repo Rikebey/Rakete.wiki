@@ -13,7 +13,7 @@ Rückstoßprinzip:
 
 F<sub>TS->R</sub> = - F<sub>R -> TS
 
-Das Rückstoßprinzip beschreibt die Art, wie sich Körper gegenseitig beeinflussen. Bewegt sich ein Körper mit der Masse m in die entgegen gesetzte Richtung eines Körpers mit der gleichen Masse m stoßen sie sich mit der Kraft F des Schubes bzw. des Rückstoßes ab. Diese Kraft wirkt in die entgegengesetzte Richtung des Ausgangspunkts. Das beschreibt auch das 3. Newtonsche Gesetz: „Zu jeder Kraft wirkt eine Gegenkraft“. Diese Kraft wirkt in die entgegengesetzte Richtung des Ausgangspunkts. So bewegt sich der Körper der Rakete, also die Masse m, vorwärts. 
+Das Rückstoßprinzip beschreibt die Art, wie sich Körper gegenseitig beeinflussen. Bewegt sich ein Körper mit der Masse m in die entgegen gesetzte Richtung eines Körpers mit der gleichen Masse m stoßen sie sich mit der Kraft F des Schubes bzw. des Rückstoßes ab. Diese Kraft wirkt in die entgegengesetzte Richtung des Ausgangspunkts. Das beschreibt auch das 3. Newtonsche Gesetz: „Zu jeder Kraft wirkt eine Gegenkraft“. So bewegt sich der Körper der Rakete, also die Masse m, vorwärts. 
 
 m * a = - m * a
 
