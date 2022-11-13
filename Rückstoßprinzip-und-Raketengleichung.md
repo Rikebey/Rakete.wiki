@@ -17,4 +17,10 @@ Das Rückstoßprinzip beschreibt die Art, wie sich Körper gegenseitig beeinflus
 
 m * a = - m * a
 
+## Rike’s explanation
+
+Damit Raketen im Weltall die Flugrichtung ändern können bzw. überhaupt erstmal aus der Atmosphäre herauskommen, müssen sie sich das Rückstoßprinzip zunutze machen, denn gemäß des I. Newton‘schen Gesetzes (Trägheitsgesetz) bewegt sich ein Körper
+mit konstanter Geschwindigkeit weiter, wenn keine äußeren Kräfte auf ihn einwirken (im       Weltall herrscht nahezu ein Vakuum.
+von Zeit zu Zeit immer langsamer, da er durch Reibungskräfte ausgebremst wird (in diesem Fall wird die Rakete vom Start bis zum Überwinden der Atmosphäre durch den Luftwiderstand ausgebremst).
+
 
