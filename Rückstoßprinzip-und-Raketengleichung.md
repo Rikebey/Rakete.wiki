@@ -27,6 +27,10 @@ b) von Zeit zu Zeit immer langsamer, da er durch Reibungskräfte ausgebremst wir
 
 ### Wie muss man sich das vorstellen? 
 
-Normalerweise muss auf einen Körper (in diesem Fall die Rakete) eine Kraft wirken, damit dieser sich in Bewegung setzt/ beschleunigt. Aber in der Luft ist die einzige Kraft die wirkt die Reibung der Luft, welche die Rakete nur abbremst. Deshalb muss die Rakete sich anders neue Beschleunigung „besorgen“, um nicht vom Himmel zu fallen (im wahrsten Sinne des Wortes). Dazu nutzt sie den Rückstoß: der Treibstoff in der Rakete wird verbrannt und nach hinten/ unten ausgestoßen, außerdem werden nacheinander die einzelnen Treibstofftanks abgestoßen (Mehrstufenrakete). Hierbei gilt: nach dem Rückstoß ist die kinetische Energie größer als davor. Die zusätzliche kinetische Energie wird durch eine chemische Reaktion freigesetzt (chemische Energie -> kinetische Energie). Das Phänomen des Rückstoßes kann man auch 
+Normalerweise muss auf einen Körper (in diesem Fall die Rakete) eine Kraft wirken, damit dieser sich in Bewegung setzt/ beschleunigt. Aber in der Luft ist die einzige Kraft die wirkt die Reibung der Luft, welche die Rakete nur abbremst. Deshalb muss die Rakete sich anders neue Beschleunigung „besorgen“, um nicht vom Himmel zu fallen (im wahrsten Sinne des Wortes). Dazu nutzt sie den Rückstoß: der Treibstoff in der Rakete wird verbrannt und nach hinten/ unten ausgestoßen, außerdem werden nacheinander die einzelnen Treibstofftanks abgestoßen (Mehrstufenrakete). Hierbei gilt: nach dem Rückstoß ist die kinetische Energie größer als davor. Die zusätzliche kinetische Energie wird durch eine chemische Reaktion freigesetzt (chemische Energie -> kinetische Energie). Das Phänomen des Rückstoßes kann man auch beim Abschuss eines Projektils aus einer Waffe beobachten. 
+
+Beim Rückstoß gelten grundsätzlich Impuls- und Energieerhaltungssatz: 
+
+1/2 x (m
 
 
