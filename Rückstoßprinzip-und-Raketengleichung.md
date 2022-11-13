@@ -31,6 +31,6 @@ Normalerweise muss auf einen Körper (in diesem Fall die Rakete) eine Kraft wirk
 
 Beim Rückstoß gelten grundsätzlich Impuls- und Energieerhaltungssatz: 
 
-1/2 x (m
+1/2*(m
 
 
